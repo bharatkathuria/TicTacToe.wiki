@@ -1,3 +1,3 @@
-##Welcome to the TicTacToe wiki! 
+## Welcome to the TicTacToe wiki! 
 
 More updates to come soon!
